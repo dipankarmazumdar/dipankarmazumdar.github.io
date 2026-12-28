@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dipankar Mazumdar | Data Systems & AI</title>
+<meta name="description" content="Dipankar Mazumdar’s writing, talks, books and research on open table formats, lakehouse architecture and AI infrastructure.">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth;--bg:#fff;--ink:#111319;--sub:#515560;--line:#dedfe5;--blue:#214fff;--pale:#eff3ff;color-scheme:light}
+html.dark{--bg:#10121a;--ink:#f7f8ff;--sub:#b6bece;--line:#343746;--blue:#89a6ff;--pale:#1b2544;color-scheme:dark}
+body{margin:auto;width:min(86%,1160px);background:var(--bg);color:var(--ink);font: 1rem Arial,Helvetica,sans-serif}
+a,button{color:inherit;text-decoration:none;cursor:pointer}button{font:inherit;background:none;padding:0;border:none}a:hover,button:hover{color:var(--blue)}
+header,nav,.social,.bar,.filters,footer,.row{display:flex;align-items:center}
+header{height:88px;border-bottom:1px solid var(--line);gap:36px}
+.logo{margin-right:auto;font-weight:900;letter-spacing:-.095em;font-size:2rem}
+b,.accent{color:var(--blue)}
+nav{gap:34px;font-weight:500}svg{display:block;width:22px;height:22px;fill:currentColor}
+#mode{padding-left:28px;border-left:1px solid var(--line)}#menu{display:none}
+.hero{position:relative;padding:clamp(70px,6.7vw,102px) 0;isolation:isolate}
+
+h1,h2,h3,p{margin:0}h1{font-size:clamp(4rem,7.65vw,6.7rem);line-height:.93;letter-spacing:-.078em;margin-left:-.055em}
+.role{max-width:46%;text-wrap:balance;line-height:1.3;font-size:clamp(1.15rem,1.6vw,1.42rem);letter-spacing:-.035em;margin:29px 0 14px;font-weight:500}
+.role a{color:var(--blue)}p{color:var(--sub);font-size:1.125rem;line-height:1.55;letter-spacing:-.014em}
+.hero p{text-wrap:balance;max-width:min(455px,44%)}.social{gap:23px;margin-top:27px}.social a{padding:3px 0}
+.bar,footer{justify-content:space-between}section{border-top:1px solid var(--line);scroll-margin-top:16px;padding:40px 0 68px}
+h2{font-size:clamp(2rem,3vw,2.7rem);letter-spacing:-.06em}.filters{gap:6px}.filters button{padding:9px 16px;font-size:.95rem;border-radius:24px}.filters [aria-pressed=true]{background:var(--ink);color:var(--bg)}
+#list{margin-top:22px}.row{gap:26px;border-bottom:1px solid var(--line);padding:23px 0}
+.thumb{width:132px;height:88px;flex:none;display:grid;place-items:center;background:var(--pale);border-radius:7px;color:var(--blue);overflow:hidden}.thumb svg{width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:1.25;stroke-linejoin:round}.thumb img{height:82px;transform:rotate(-7deg) translateY(6px)}
+small{font: .82rem monospace;color:var(--sub)}small span{color:var(--blue);text-transform:uppercase;letter-spacing:.05em}
+h3{margin-top:9px;font-size:clamp(1.2rem,1.9vw,1.56rem);letter-spacing:-.035em;line-height:1.18}
+.action{margin-left:auto;color:var(--sub);font-size:.94rem}.row:hover .action{color:inherit;text-decoration:underline}
+.copy p{font-size:1rem;line-height:1.45;margin:7px 0 10px;max-width:76ch}
+.row .action{display:inline-block;color:var(--blue);font-size:.93rem}
+@media(max-width:740px){.row{align-items:flex-start}.copy p{font-size:1rem}.row .thumb{margin-top:4px}}
+#about{display:flex;gap:6%;align-items:flex-start}#about img{margin-top:6px;width:24%;border-radius:12px}#about p{max-width:680px;margin:16px 0}footer{padding:26px 0;border-top:1px solid var(--line);font-size:.9rem}
+@media(max-width:920px){body{width:90%}nav{gap:18px}.hero p{max-width:50%}.filters button{padding:8px 10px}.role{max-width:50%}}
+@media(max-width:740px){header{height:68px;gap:22px;position:relative;z-index:2}.logo{font-size:1.7rem}#mode{border:none;padding:0}#menu{display:block}nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--bg);padding:24px 0;border-bottom:1px solid var(--line)}nav.open{display:grid}.hero{padding:48px 0 14px}h1{font-size:min(16vw,5.3rem)}.role,.hero p{max-width:100%}.role{margin:22px 0 10px;font-size:1.07rem}p{font-size:1.025rem}.social{margin-top:18px}.bar{display:block}.filters{margin-top:18px;justify-content:space-between;gap:0}.filters button{font-size:clamp(.78rem,3.5vw,.94rem);padding:8px 1.7vw}.filters button:first-child{padding-inline:12px}section{padding:26px 0 44px}.row{gap:14px;padding:18px 0}.thumb{width:21vw;height:17vw}.thumb img{height:16vw}small{font-size:.75rem}h3{font-size:1.1rem;margin-top:6px}#list{margin-top:6px}#about{display:block}#about img{float:right;margin-left:15px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+#about p a{text-decoration:underline;text-underline-offset:.16em;font-weight:600}
+ .hero{display:grid;grid-template-columns:47% 47%;justify-content:space-between;align-items:center}
+.intro p,.intro .role{max-width:100%}
+.intro p{max-width:455px}
+.systems{display:block;width:116%;align-self:start;margin:-6% 0 -6% -7%}
+.systems .night{display:none}
+.dark .systems .night{display:block}
+.dark .systems .day{display:none}
+.systems img{display:block;width:100%;height:auto}
+@media(min-width:741px) and (max-width:990px){.hero h1{font-size:7.6vw}}
+@media(max-width:740px){.hero{display:block;padding-bottom:18px}.systems{width:100%;max-width:440px;margin:10px auto 0}}
+.terrain{position:relative;aspect-ratio:640/520;cursor:pointer}
+.terrain img{pointer-events:none;user-select:none}
+.point{position:absolute;transform:translate(-50%,-50%);width:44px;height:44px;display:grid;place-items:center;border-radius:50%;touch-action:manipulation}
+.point:before{content:"+";display:grid;place-items:center;width:23px;height:23px;font:500 20px/1 Arial;background:var(--blue);color:var(--bg);border:2px solid var(--bg);border-radius:50%;box-shadow:0 0 0 1px var(--blue),0 0 0 6px color-mix(in srgb,var(--blue) 13%,transparent)}
+.point:hover:before,.point:focus-visible:before{transform:scale(1.15)}
+.point[aria-expanded=true]:before{content:"−";color:var(--bg);background:var(--ink);box-shadow:0 0 0 2px var(--blue)}
+.point:focus-visible{outline:2px solid var(--ink)}
+.explore-note{text-align:center;font-size:.9rem;color:var(--sub);margin:5px 0 12px}
+#detail{position:relative;margin:10px auto 24px;padding:16px 46px 18px 20px;background:var(--pale);border-left:3px solid var(--blue);border-radius:0 10px 10px 0;width:92%}
+#detail h3{font-size:1.24rem;margin:0}
+#detail p{font-size:1rem;line-height:1.45;text-wrap:wrap;max-width:none;margin:6px 0 9px}
+#detail a{color:var(--blue);text-decoration:underline;text-underline-offset:3px;line-height:1.4}
+#dismiss{position:absolute;right:0;top:0;width:44px;height:44px;font-size:1.5rem}
+.hero:has(#detail:not([hidden])) .intro{align-self:start}
+@media(max-width:740px){.point:before{width:20px;height:20px;font-size:18px}#detail{width:100%;margin-bottom:6px}}
+@media(prefers-reduced-motion:no-preference){.point:before{transition:transform .18s}#detail:not([hidden]){animation:arrive .18s ease-out}@keyframes arrive{from{transform:translateY(6px);opacity:0}}}
+</style></head>
+<body id="top"><header><a class="logo" href="#top" aria-label="Home">DM<b>.</b></a>
+<nav id="nav"><a href="#writing">Writing</a><a href="#speaking">Speaking</a><a href="#books">Books</a><a href="#research">Research</a><a href="#about">About</a></nav>
+<button id="mode" aria-label="Toggle dark mode"><svg viewBox="0 0 24 24" fill="none"><path d="M20.8 14A9 9 0 0 1 10 3.2 9 9 0 1 0 20.8 14Z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button>
+<button id="menu" aria-label="Navigation" aria-expanded="false"><svg viewBox="0 0 24 24"><path stroke="currentColor" stroke-width="2" d="M1 7h22M1 16h22"/></svg></button></header>
+<main><div class="hero"><div class="intro">
+<h1>Dipankar<br>Mazumdar<b>.</b></h1>
+<div class="role">Director of Developer Relations @ <a href="https://www.cloudera.com/">Cloudera</a></div>
+<p>I build lakehouses using open table formats. I write and speak about how they work and the data infrastructure behind AI&nbsp;agents.</p>
+<div class="social">
+<a href="https://www.linkedin.com/in/dipankar-mazumdar/" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M2 1h20q1 0 1 1v20q0 1-1 1H2q-1 0-1-1V2q0-1 1-1M5.8 4a1.8 1.8 0 1 0 .01 3.6A1.8 1.8 0 0 0 5.8 4M4.2 9v11h3.3V9zm5.5 0v11H13v-6c0-3.3 4-3.4 4 0v6h3.3v-6.7c0-5-5-5.5-7.4-2.9V9Z" fill-rule="evenodd"/></svg></a>
+<a href="https://github.com/dipankarmazumdar" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d="M12 .5A11.8 11.8 0 0 0 8.3 23.6c.6.1.8-.3.8-.6v-2.3c-3.4.7-4.1-1.4-4.1-1.4-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.9 1.3 1.9 1.3 1.1 1.9 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.3-3.2-.2-.3-.6-1.6.1-3.2 0 0 1-.3 3.3 1.2a12 12 0 0 1 6 0C17.4 4.9 18.4 5.2 18.4 5.2c.7 1.6.3 2.9.1 3.2.8.8 1.3 1.9 1.3 3.2 0 4.6-2.8 5.6-5.5 5.9.5.4.9 1.1.9 2.2V23c0 .3.2.7.8.6A11.8 11.8 0 0 0 12 .5"/></svg></a>
+<a href="https://x.com/dipankartnt" aria-label="X"><svg viewBox="0 0 24 24"><path d="M1 2h6.7l5.7 7.6L20 2h2.5l-8 9.1L23 22h-6.7l-6.1-8.1L3 22H.5l8.6-9.7ZM5 4l12.3 16h1.9L6.9 4Z" fill-rule="evenodd"/></svg></a>
+</div></div>
+<div class="systems" role="group" aria-label="Explore my work in data and AI">
+<div class="terrain">
+<img class="day" src="data-ai.svg" width="640" height="520" alt="">
+<img class="night" src="data-ai-dark.svg" width="640" height="520" alt="">
+</div>
+<div class="explore-note">Select a point to explore my work</div>
+<div id="detail" hidden>
+<button id="dismiss" aria-label="Close topic">×</button>
+<div aria-live="polite" aria-atomic="true"><h3></h3><p></p><a></a></div>
+</div>
+</div></div>
+<section id="work"><div class="bar"><h2>Selected work</h2><div class="filters"></div></div><div id="list"></div></section>
+<section id="about"><img src="avatar.jpg" alt="Dipankar Mazumdar"><div><h2>About me</h2><p>I lead worldwide developer initiatives focused on lakehouse and Generative AI currently at Cloudera. My focus is helping engineering teams build reliable &amp; robust data platforms using open-source solutions like <a class="accent" href="https://iceberg.apache.org">Apache Iceberg</a> and <a class="accent" href="https://hudi.apache.org">Apache Hudi</a>. My prior gigs were in roles such as Software and Data/ML Engineering. I completed my Masters Research on <a class="accent" href="https://www.mdpi.com/2079-9292/10/22/2862">Explainable AI</a> in 2021 from Dalhousie University, Canada.</p>
+<p>I am the author of the book <a class="accent" href="https://a.co/d/dPa8Wcn">Engineering Lakehouses with Open Table Formats</a> and have publicly spoken at numerous conferences such as Databricks’ Data+AI, Netflix Engineering, ApacheCon, Scale By the Bay, Data Day Texas, among others.</p>
+<a class="accent" href="https://www.linkedin.com/in/dipankar-mazumdar/">Connect on LinkedIn</a></div></section></main>
+<footer>© 2026 Dipankar Mazumdar<a href="#top">Back to top</a></footer>
+<script src="work.js"></script><script src="app.js"></script></body></html>
